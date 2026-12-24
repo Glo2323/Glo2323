@@ -14,10 +14,9 @@
 public class Messie extends Developer {
     String   role        = "Software developer";
     String   training    = "Software Application Development @ Year Up United";
-    String   mainWeapon  = "Java";
-    String[] learning    = {"Advanced Java", "DevOps", "Cloud"};
+    String   mainWeapon  = "Java, Python, SQL, AI tool Integration";
+    String[] learning    = {"Advanced Java", "DevOps", "Cloud, SpringBoot"};
     String[] languages   = {"English", "Kinyarwanda"};
-    String   background  = "Led teams at AMC Theatres and Take 5 Carwash";
     String   currentForm = "Super Saiyan God";
     String   nextForm    = "DevOps engineer";
     boolean  over9000    = true;
